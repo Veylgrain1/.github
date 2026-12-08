@@ -2,9 +2,9 @@
 
 <img src="./veylgrain.png" alt="Veylgrain" width="72" height="72" />
 
-**Native image and video models from leading AI developers. Verified configurations priced 50% or more below official API rates.**
+**Native image and video models from leading AI developers. Every model costs at least 50% less than its official API price.**
 
-Veylgrain brings native models, media processing and the developer tools to automate both into one platform. Start in the browser, compare exact prices, then run the same workflow through one API key. Our pricing target across the model catalog is **half the model maker’s public pay-as-you-go rate or less** for comparable configurations.
+Veylgrain brings native models, media processing and the developer tools to automate both into one platform. Start in the browser, compare exact prices, then run the same workflow through one API key. **Across our entire model catalog, each model is priced at half the model maker’s official public pay-as-you-go rate or less for the same configuration.**
 
 [Website](https://veylgrain.com/) · [Model catalog](https://veylgrain.com/models) · [Pricing](https://veylgrain.com/pricing) · [Developer docs](https://veylgrain.com/docs/quickstart) · [Playground](https://veylgrain.com/playground) · [Tools](https://veylgrain.com/tools)
 
@@ -50,7 +50,7 @@ For a first integration, try a [free quote](https://github.com/Veylgrain1/api#yo
 
 ## 中文介绍
 
-**一个 API 接入主流厂商原生图像和视频模型，已核实的规格较官方公开价低 50% 以上。** 我们面向整个模型目录的定价目标是，同规格价格达到模型厂商公开按量价的一半或更低。以 Seedance 2.5 为例，720p、16:9、5 秒文生视频单次 **5.4 积分（US$0.54）**，较 BytePlus 官方估算低 **53.3%**。同规格的 Seedance 2.5 Flash 单次 **3.548 积分（US$0.3548）**。
+**一个 API 接入主流厂商原生图像和视频模型，所有模型的同规格价格均比官方公开按量价低至少 50%。** 以 Seedance 2.5 为例，720p、16:9、5 秒文生视频单次 **5.4 积分（US$0.54）**，较 BytePlus 官方估算低 **53.3%**。同规格的 Seedance 2.5 Flash 单次 **3.548 积分（US$0.3548）**。
 
 - **保留原生模型规格。** 各型号独立展示支持的模式、素材、分辨率、时长和其他参数，网页试用和 API 调用使用同一份模型规格。
 - **图片与视频处理工具箱。** 从网页使用已开放的工具，或通过统一 API 把媒体处理接入现有工作流。工具目录持续扩展。
