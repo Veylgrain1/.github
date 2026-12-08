@@ -2,30 +2,39 @@
 
 <img src="./veylgrain.png" alt="Veylgrain" width="72" height="72" />
 
-**Native AI image and video models through one API, with low usage-based pricing.**
+**Native image and video models from leading AI developers. Verified configurations priced 50% or more below official API rates.**
 
-Veylgrain serves creators, developers and teams who need to go from a prompt or reference file to a usable image or video. Explore a model in the browser, then automate the same operation with the REST API, SDK, MCP or an Agent Skill. Model settings, quotes, task history and generated assets use the same account.
+Veylgrain brings native models, media processing and the developer tools to automate both into one platform. Start in the browser, compare exact prices, then run the same workflow through one API key. Our pricing target across the model catalog is **half the model maker’s public pay-as-you-go rate or less** for comparable configurations.
 
 [Website](https://veylgrain.com/) · [Model catalog](https://veylgrain.com/models) · [Pricing](https://veylgrain.com/pricing) · [Developer docs](https://veylgrain.com/docs/quickstart) · [Playground](https://veylgrain.com/playground) · [Tools](https://veylgrain.com/tools)
 
-## What you can build
+## Why Veylgrain
 
 | Workflow | What Veylgrain provides |
 | --- | --- |
-| Generate or edit images | GPT Image, Nano Banana and Seedream, with model-specific controls for size, aspect ratio, quality and reference media |
-| Generate or edit video | Seedance, Kling and MiniMax H3, with supported text, image, first/last frame, video or audio inputs shown for each operation |
-| Improve an existing video | Video Super Resolution with target resolution, bitrate and frame interpolation controls, billed by the measured input length |
-| Integrate into an app or agent | REST with OpenAPI, JavaScript and TypeScript SDK, Python CLI and Agent Skill, hosted and local MCP, and OpenAI-compatible Images endpoints |
-| Manage production workloads | Account-wide queue, API key groups with credit limits and expiry, task receipts, private assets and exportable usage records |
+| Use native image and video models | Choose across model families from providers including ByteDance, OpenAI, Google, Kuaishou and MiniMax. Each model keeps its own operations, settings and media requirements. |
+| Lower your generation cost | Compare published rates by model and operation, then get a live quote for your exact settings. Set a credit ceiling before jobs are accepted. |
+| Process images and videos | Use the expanding media toolbox for image and video processing workflows. Browse available tools on the web and call published operations through the same API. |
+| Integrate with one API key | Use REST with OpenAPI, a JS/TS SDK, hosted or local MCP, an Agent Skill with a Python CLI, or supported OpenAI Images clients. |
+| Run and reconcile work | The browser and API share an account queue and task history. Set API key credit limits and expiry dates, reuse reference assets, and export itemized credit usage. |
 
 Each model has its own stable identifier and operation schema. Inspect the selected operation for its supported inputs and constraints. The [complete catalog](https://veylgrain.com/v1/catalog) includes documented operations and their availability. [Available models](https://veylgrain.com/v1/models) lists models currently open for submissions.
 
-## Pricing you can verify before submitting
+## Seedance 2.5 at over 50% below the official estimate
 
-- **Image generation can cost a fraction of a cent.** One GPT Image 2 text-to-image request at 1K, 3:4, low quality quoted at **US$0.00168 (0.0168 credits)** on December 9, 2026.
-- **Quote the exact configuration.** `POST /v1/quotes` returns the price for the selected model, operation and parameters. The site publishes the [full rate table](https://veylgrain.com/pricing.md) and [machine-readable pricing](https://veylgrain.com/pricing.json?view=operations).
-- **Set a per-job budget.** Send `max_credits` with a generation request. Use an `Idempotency-Key` so a retry of the same request can recover the original job without a second reservation.
-- **Reconcile the result.** Task receipts show reserved, refunded and net credits. Generated files are available to the owner for 30 days after completion.
+A **5-second Seedance 2.5 video at 720p costs US$0.54 (5.4 credits)** on Veylgrain, about **53.3% below** BytePlus ModelArk’s public estimate of US$1.156 for the matching configuration.
+
+| Native model | Output | Veylgrain per video | BytePlus estimate | Savings |
+| --- | --- | ---: | ---: | ---: |
+| Seedance 2.5 | 480p | US$0.2402 | US$0.514 | 53.3% |
+| **Seedance 2.5** | **720p** | **US$0.54** | **US$1.156** | **53.3%** |
+| Seedance 2.5 | 1080p | US$1.3365 | US$2.843 | 53.0% |
+| Seedance 2.5 Flash | 480p | US$0.1578 | US$0.34 | 53.6% |
+| Seedance 2.5 Flash | 720p | US$0.3548 | US$0.76 | 53.3% |
+
+The comparison uses 5-second, 16:9 output without an input video. Veylgrain quotes were checked on December 9, 2026. Use the live quote for your settings. [Veylgrain pricing](https://veylgrain.com/pricing) · [BytePlus ModelArk estimates](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing)
+
+`POST /v1/quotes` prices the exact model, operation and parameters. Set `max_credits` to limit spend on one job and use an `Idempotency-Key` to recover the same task if a submission is interrupted. Task receipts show reserved, refunded and net credits. Owners can download generated files for 30 days after completion. [Pricing by configuration](https://veylgrain.com/pricing.md) · [Pricing API](https://veylgrain.com/pricing.json?view=operations)
 
 ## Developer repositories
 
@@ -41,9 +50,12 @@ For a first integration, try a [free quote](https://github.com/Veylgrain1/api#yo
 
 ## 中文介绍
 
-Veylgrain 面向创作者、开发者和团队，提供主流厂商原生图像、视频模型的统一接入。可以先在网页工作台试用，再通过 API、SDK、MCP 或 Agent Skill 接进自己的创作流程。网页与 API 共用账号、模型规格、积分和任务记录。现有工具包括视频超分，工具箱会继续扩展。
+**一个 API 接入主流厂商原生图像和视频模型，已核实的规格较官方公开价低 50% 以上。** 我们面向整个模型目录的定价目标是，同规格价格达到模型厂商公开按量价的一半或更低。以 Seedance 2.5 为例，720p、16:9、5 秒文生视频单次 **5.4 积分（US$0.54）**，较 BytePlus 官方估算低 **53.3%**。同规格的 Seedance 2.5 Flash 单次 **3.548 积分（US$0.3548）**。
 
-价格按具体型号、模式和参数公开。实测 GPT Image 2 文生图在 1K、3:4、低质量配置下单次报价为 **0.0168 积分（US$0.00168）**。提交前可以实时估价和设定单次积分上限。完成后可查看扣费、退款和结果，生成文件可在 30 天内下载。
+- **保留原生模型规格。** 各型号独立展示支持的模式、素材、分辨率、时长和其他参数，网页试用和 API 调用使用同一份模型规格。
+- **图片与视频处理工具箱。** 从网页使用已开放的工具，或通过统一 API 把媒体处理接入现有工作流。工具目录持续扩展。
+- **费用可预估、可控制、可对账。** 查看完整费率，按实际参数报价，给每次任务设积分上限，并按任务或密钥查询消费和退款。
+- **网页与开发者工具共用账户。** 从工作台到 REST、SDK、MCP 或 Agent Skill，共用积分、任务记录和生成资产。团队可按用途分组管理 API 密钥，并独立设置密钥额度和到期时间。
 
 [中文官网](https://veylgrain.com/zh) · [价格与估算](https://veylgrain.com/zh/pricing) · [图像和视频工作台](https://veylgrain.com/zh/playground) · [工具箱](https://veylgrain.com/zh/tools) · [Agent 接入](https://veylgrain.com/zh/docs/agents)
 
