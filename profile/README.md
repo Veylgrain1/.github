@@ -20,19 +20,21 @@ Veylgrain brings native models, media processing and the developer tools to auto
 
 Each model has its own stable identifier and operation schema. Inspect the selected operation for its supported inputs and constraints. The [complete catalog](https://veylgrain.com/v1/catalog) includes documented operations and their availability. [Available models](https://veylgrain.com/v1/models) lists models currently open for submissions.
 
-## Seedance 2.5 at over 50% below the official estimate
+## Seedance video pricing
 
-A **5-second Seedance 2.5 video at 720p costs US$0.54 (5.4 credits)** on Veylgrain, about **53.3% below** BytePlus ModelArk’s public estimate of US$1.156 for the matching configuration.
+A **5-second Seedance 2.5 video at 720p costs US$0.486 (4.86 credits)** on Veylgrain, about **58.0% below** BytePlus ModelArk’s public estimate of US$1.156 for the matching configuration.
 
 | Native model | Output | Veylgrain per video | BytePlus estimate | Savings |
 | --- | --- | ---: | ---: | ---: |
-| Seedance 2.5 | 480p | US$0.2402 | US$0.514 | 53.3% |
-| **Seedance 2.5** | **720p** | **US$0.54** | **US$1.156** | **53.3%** |
-| Seedance 2.5 | 1080p | US$1.3365 | US$2.843 | 53.0% |
-| Seedance 2.5 Flash | 480p | US$0.1578 | US$0.34 | 53.6% |
-| Seedance 2.5 Flash | 720p | US$0.3548 | US$0.76 | 53.3% |
+| Seedance 2.5 | 480p | US$0.21618 | US$0.514 | 57.9% |
+| **Seedance 2.5** | **720p** | **US$0.486** | **US$1.156** | **58.0%** |
+| Seedance 2.5 | 1080p | US$1.20285 | US$2.843 | 57.7% |
+| Seedance 2.5 Flash | 480p | US$0.14202 | US$0.34 | 58.2% |
+| Seedance 2.5 Flash | 720p | US$0.31932 | US$0.76 | 58.0% |
 
-The comparison uses 5-second, 16:9 output without an input video. Veylgrain quotes were checked on December 9, 2026. Use the live quote for your settings. [Veylgrain pricing](https://veylgrain.com/pricing) · [BytePlus ModelArk estimates](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing)
+Seedance 2.0 at 720p costs **US$0.3195 (3.195 credits)** for the same five-second text-to-video request.
+
+The comparison uses 5-second, 16:9 output without an input video. Veylgrain quotes were checked on December 14, 2026. Use the live quote for your settings. [Veylgrain pricing](https://veylgrain.com/pricing) · [BytePlus ModelArk estimates](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing)
 
 `POST /v1/quotes` prices the exact model, operation and parameters. Set `max_credits` to limit spend on one job and use an `Idempotency-Key` to recover the same task if a submission is interrupted. Task receipts show reserved, refunded and net credits. Owners can download generated files for 30 days after completion. [Pricing by configuration](https://veylgrain.com/pricing.md) · [Pricing API](https://veylgrain.com/pricing.json?view=operations)
 
@@ -50,7 +52,7 @@ For a first integration, try a [free quote](https://github.com/Veylgrain1/api#yo
 
 ## 中文介绍
 
-**一个 API 接入主流厂商原生图像和视频模型，所有模型的同规格价格均比官方公开按量价低至少 50%。** 以 Seedance 2.5 为例，720p、16:9、5 秒文生视频单次 **5.4 积分（US$0.54）**，较 BytePlus 官方估算低 **53.3%**。同规格的 Seedance 2.5 Flash 单次 **3.548 积分（US$0.3548）**。
+**一个 API 接入主流厂商原生图像和视频模型，所有模型的同规格价格均比官方公开按量价低至少 50%。** 以 Seedance 2.5 为例，720p、16:9、5 秒文生视频单次 **4.86 积分（US$0.486）**，较 BytePlus 官方估算低 **58.0%**。同规格的 Seedance 2.5 Flash 单次 **3.1932 积分（US$0.31932）**，Seedance 2.0 单次 **3.195 积分（US$0.3195）**。
 
 - **保留原生模型规格。** 各型号独立展示支持的模式、素材、分辨率、时长和其他参数，网页试用和 API 调用使用同一份模型规格。
 - **图片与视频处理工具箱。** 从网页使用已开放的工具，或通过统一 API 把媒体处理接入现有工作流。工具目录持续扩展。
