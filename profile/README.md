@@ -38,6 +38,10 @@ The comparison uses 5-second, 16:9 output without an input video. One credit equ
 
 `POST /v1/quotes` prices the exact model, operation and parameters. Set `max_credits` to limit spend on one job and use an `Idempotency-Key` to recover the same task if a submission is interrupted. Task receipts show reserved, refunded and net credits. Owners can download generated files for 30 days after completion. [Pricing by configuration](https://veylgrain.com/pricing.md) · [Pricing API](https://veylgrain.com/pricing.json?view=operations)
 
+## From one reference to a complete set
+
+Use GPT Image 2.6 Flare or Sunburst to combine up to 16 references in one edit. Supply them in the same order in the browser, the API or an agent. For four variations from a single prompt, Midjourney returns the complete set in one task. Check the [operation schema](https://veylgrain.com/v1/models/midjourney/schema?operation=t2i) for version-specific limits.
+
 ## Developer repositories
 
 | Repository | Start here |
